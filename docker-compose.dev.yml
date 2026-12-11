@@ -1,6 +1,6 @@
 services:
   astro:
-    image: node:22-alpine
+    image: node:24-alpine
     container_name: sukha-astro
     working_dir: /workspace
     command: >
@@ -21,7 +21,7 @@ services:
       - sukha
 
   payload:
-    image: node:22-alpine
+    image: node:24-alpine
     container_name: sukha-payload
     working_dir: /workspace
     command: >
