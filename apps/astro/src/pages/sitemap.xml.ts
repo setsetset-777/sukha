@@ -5,8 +5,8 @@ import type { APIRoute } from 'astro'
 
 export const prerender = false
 
-export const GET: APIRoute = async ({ site, url }) => {
-  const baseUrl = (site?.origin ?? url.origin).replace(/\/$/, '')
+export const GET: APIRoute = async () => {
+  const baseUrl = process.env.CLIENT_URL?.replace(/\/$/, '')
 
   const entries = await Promise.all(
     localization.locales.map(async (locale) => {

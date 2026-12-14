@@ -16,7 +16,7 @@ export const GET: APIRoute = async ({ params, site, url }) => {
     return new Response('Not found', { status: 404 })
   }
 
-  const baseUrl = (site?.origin ?? url.origin).replace(/\/$/, '')
+  const baseUrl = process.env.CLIENT_URL?.replace(/\/$/, '')
   const general = await getGeneral(locale)
 
   const urls = Object.values<Route>(general?.routes || [])
