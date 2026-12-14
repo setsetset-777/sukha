@@ -6,7 +6,7 @@ import type { APIRoute } from 'astro'
 
 export const prerender = false // on-demand rendering; see note below for static
 
-export const GET: APIRoute = async ({ params, site, url }) => {
+export const GET: APIRoute = async ({ params }) => {
   const { locales } = localization
   const code = params.locale as LocaleCode
   const locale = locales.find(({ code: c }) => c === code)
