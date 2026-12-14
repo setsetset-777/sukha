@@ -107,7 +107,6 @@ export const urlFields = ({
               nextValue = siblingData.title ?? ''
             }
 
-            console.log('>>>>>>', nextValue)
             return slugifyWithAccents(nextValue)
           },
           trimWhitespace,
