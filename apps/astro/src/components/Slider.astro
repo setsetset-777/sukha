@@ -203,6 +203,7 @@ const { projects, slidesArialLabel, projectLinkLabel } = Astro.props
 
     .card {
       --min-width: #{pxToRem(180px)};
+      --max-width: #{pxToRem(600px)};
       @include transition(opacity, $transition-time);
       opacity: var(--slide-info-opacity);
       z-index: 3;
@@ -221,6 +222,7 @@ const { projects, slidesArialLabel, projectLinkLabel } = Astro.props
         padding: var(--space-16) var(--space-24) var(--space-16) var(--space-48);
         border-radius: var(--radius-2);
         min-width: var(--min-width);
+        max-width: var(--max-width);
         display: flex;
         flex-direction: column;
         align-items: end;
@@ -243,6 +245,11 @@ const { projects, slidesArialLabel, projectLinkLabel } = Astro.props
       &__title {
         @include heading(3);
         color: inherit;
+        @include multi-line-ellipsis(2);
+      }
+
+      &__client {
+        @include multi-line-ellipsis(2);
       }
 
       &__link {

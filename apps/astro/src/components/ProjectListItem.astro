@@ -26,7 +26,7 @@ let taggedUrl = appendTagSearch(url, search)
     )}
   </div>
   <div class="project-list-item__info">
-    <span class="project-list-item__title">{title}</span>
+    <h2 class="project-list-item__title">{title}</h2>
     <span class="project-list-item__client">{client}</span>
   </div>
 </a>
@@ -76,9 +76,11 @@ let taggedUrl = appendTagSearch(url, search)
     &__title {
       @include heading(3);
       color: inherit;
+      @include multi-line-ellipsis(3);
     }
 
     &__client {
+      @include multi-line-ellipsis(3);
     }
 
     &:hover,
