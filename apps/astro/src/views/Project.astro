@@ -87,10 +87,10 @@ let backUrl = backLink?.url && appendTagSearch(backLink?.url, search)
                     }}
                     loading="lazy"
                     decoding="async"
-                    fit="contain"
                     width={image.sizes?.[2000]?.width}
                     height={image.sizes?.[2000]?.height}
                     credit={image.credit as Partner}
+                    class="height"
                   />
                 </div>
               ),
@@ -214,8 +214,9 @@ let backUrl = backLink?.url && appendTagSearch(backLink?.url, search)
       position: relative;
       mix-blend-mode: luminosity;
       filter: grayscale(1);
-      width: var(--image-width);
+      width: auto;
       height: var(--image-height);
+      flex: 0;
     }
   }
 
