@@ -216,7 +216,6 @@ let backUrl = backLink?.url && appendTagSearch(backLink?.url, search)
       filter: grayscale(1);
       width: auto;
       height: var(--image-height);
-      flex: 0;
     }
   }
 
@@ -276,6 +275,10 @@ let backUrl = backLink?.url && appendTagSearch(backLink?.url, search)
     .existing {
       --image-height: #{pxToRem(360px)};
       --image-width: auto;
+
+      &__image {
+        flex: 0;
+      }
     }
 
     .footer {
